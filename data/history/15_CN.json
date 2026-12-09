@@ -1,13 +1,23 @@
 {
   "history": [
     {
+      "version": "PLK110_17.0.2.301(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "first_seen": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "status": "current",
+      "md5": "83b191b86d4e395ebbba8e01fa0a8d86"
+    },
+    {
       "version": "PLK110_17.0.0.105(CN01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
       "first_seen": "2026-10-21",
       "last_checked": "2026-10-21",
-      "status": "current",
+      "status": "archived",
       "md5": "23541cc2dacaa0af4020c8aff60b3d96"
     },
     {

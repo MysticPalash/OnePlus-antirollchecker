@@ -60,7 +60,7 @@
         "minor": 120,
         "md5": "81bc0356f4e9dee62a305db9be52c3a8",
         "first_seen": "2026-02-04",
-        "last_checked": "2026-11-11",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -246,7 +246,7 @@
         "minor": 120,
         "md5": "67130cd50f5b870b193d00bea8594851",
         "first_seen": "2026-09-09",
-        "last_checked": "2026-11-11",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -336,7 +336,7 @@
         "minor": 120,
         "md5": "ced5590504fe54d3672d3ba6bf061e63",
         "first_seen": "2026-09-10",
-        "last_checked": "2026-11-11",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -919,7 +919,7 @@
         "minor": 120,
         "md5": "67b2053b1be6dc34218767796f407104",
         "first_seen": "2026-10-20",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": true,
         "regions": [
@@ -1301,6 +1301,33 @@
     "device_name": "Oppo Find N3",
     "device_order": 48,
     "versions": {
+      "CPH2499_17.0.0.100(EX01)": {
+        "arb": 0,
+        "major": 2,
+        "minor": 0,
+        "md5": "ded6ed47a59c1347cd36c4e28a433831",
+        "first_seen": "2026-12-13",
+        "last_checked": "2026-12-13",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "TH",
+          "MY"
+        ]
+      },
+      "CPH2499_16.0.5.1302(EX01)": {
+        "arb": 0,
+        "major": 2,
+        "minor": 0,
+        "md5": "11f861228a8f272bfecfcfeb607d3e59",
+        "first_seen": "2026-12-13",
+        "last_checked": "2026-12-13",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "TW"
+        ]
+      },
       "CPH2499_16.0.5.1301(EX01)": {
         "arb": 0,
         "major": 2,
@@ -1626,7 +1653,7 @@
         "minor": 120,
         "md5": "abb2a1ef3450621de3073f48d5215b19",
         "first_seen": "2026-03-10",
-        "last_checked": "2026-11-11",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -1903,7 +1930,7 @@
         "minor": 120,
         "md5": "ebac589ae3ea435b59eaf336293bc633",
         "first_seen": "2026-08-19",
-        "last_checked": "2026-11-11",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -2384,7 +2411,7 @@
         "minor": 0,
         "md5": "7b3a8722f2e7395367ec6d3e8851c0ba",
         "first_seen": "2026-09-17",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -2442,7 +2469,7 @@
         "minor": 120,
         "md5": "aaeaae4bedf7d78dc92767f882ec1c9b",
         "first_seen": "2026-10-21",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": true,
         "regions": [
@@ -2656,6 +2683,19 @@
     "device_name": "OnePlus 12",
     "device_order": 7,
     "versions": {
+      "CPH2581_17.0.0.100(EX01)": {
+        "arb": 1,
+        "major": 3,
+        "minor": 0,
+        "md5": "c522d4c4bd3c1c53fc4ee4306a3d150f",
+        "first_seen": "2026-12-13",
+        "last_checked": "2026-12-13",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO"
+        ]
+      },
       "CPH2581_16.0.10.601(EX01)": {
         "arb": 1,
         "major": 3,
@@ -2702,7 +2742,7 @@
         "md5": "e8cb484c5244a14546ebee3470cf6ec6",
         "first_seen": "2026-06-30",
         "last_checked": "2026-07-28",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "GLO",
@@ -4020,6 +4060,19 @@
     "device_name": "Oppo Find N5",
     "device_order": 47,
     "versions": {
+      "CPH2671_17.0.1.201(EX01)": {
+        "arb": 0,
+        "major": 3,
+        "minor": 0,
+        "md5": "d9b8c65ebbee57349c2df254924a7fbe",
+        "first_seen": "2026-12-13",
+        "last_checked": "2026-12-13",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "MY"
+        ]
+      },
       "CPH2671_17.0.0.100(EX01)": {
         "arb": 0,
         "major": 3,
@@ -4342,6 +4395,19 @@
     "device_name": "OnePlus Nord 5",
     "device_order": 24,
     "versions": {
+      "CPH2707_17.0.1.200(EX01)": {
+        "arb": 0,
+        "major": 3,
+        "minor": 0,
+        "md5": "6561a3c4059d4d784580e2e41c9c9aaf",
+        "first_seen": "2026-12-13",
+        "last_checked": "2026-12-13",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
       "CPH2707_16.0.5.1301(EX01)": {
         "arb": 0,
         "major": 3,
@@ -4349,7 +4415,7 @@
         "md5": "5a7aece47ade5074e45b3b1c067883d7",
         "first_seen": "2026-11-06",
         "last_checked": "2026-11-26",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "IN"
@@ -5302,7 +5368,7 @@
         "minor": 120,
         "md5": "ab3c412e906853535f21f2823d2358d7",
         "first_seen": "2026-02-04",
-        "last_checked": "2026-11-11",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -6414,7 +6480,7 @@
         "minor": 0,
         "md5": "e08a8f50a437f32f57a027c8d87969d3",
         "first_seen": "2026-11-14",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -6518,6 +6584,19 @@
     "device_name": "OnePlus Pad 3",
     "device_order": 42,
     "versions": {
+      "OPD2415_17.0.0.103(EX01)": {
+        "arb": 1,
+        "major": 3,
+        "minor": 0,
+        "md5": "66e5d6c21f45c5db17b8bb81d4e6c799",
+        "first_seen": "2026-12-13",
+        "last_checked": "2026-12-13",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO"
+        ]
+      },
       "OPD2415_16.0.10.600(EX01)": {
         "arb": 1,
         "major": 3,
@@ -6770,7 +6849,7 @@
         "minor": 0,
         "md5": "79b6018bda18016377577a6af4269785",
         "first_seen": "2026-12-08",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -6867,7 +6946,7 @@
         "minor": 0,
         "md5": "aaab87845db757fe0b4c2cc7fd72cd73",
         "first_seen": "2026-12-08",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -6964,7 +7043,7 @@
         "minor": 0,
         "md5": "981bc64cd529498fe5eb0f7684fc3340",
         "first_seen": "2026-12-08",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -7061,7 +7140,7 @@
         "minor": 0,
         "md5": "ec8c5cee5e0fa04d89fd6ece03069216",
         "first_seen": "2026-11-18",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -7398,7 +7477,7 @@
         "minor": 0,
         "md5": "3b131c9fe5efca5cfdb65e318ae48538",
         "first_seen": "2026-11-19",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -7547,7 +7626,7 @@
         "minor": 0,
         "md5": "c66d40afc2adcbbfbe219bd066832efa",
         "first_seen": "2026-12-07",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -7722,7 +7801,7 @@
         "minor": 0,
         "md5": "6c5ccc5006fc5db104cdfffc80ec55f1",
         "first_seen": "2026-11-19",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -7858,7 +7937,7 @@
         "minor": 0,
         "md5": "13fb8b11b71d8c68e22bdc77562782c8",
         "first_seen": "2026-11-19",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -8020,7 +8099,7 @@
         "minor": 0,
         "md5": "83b191b86d4e395ebbba8e01fa0a8d86",
         "first_seen": "2026-12-09",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -8221,7 +8300,7 @@
         "minor": 0,
         "md5": "fb2483582de5a67d44598b85adc498b4",
         "first_seen": "2026-11-14",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
@@ -8409,7 +8488,7 @@
         "minor": 0,
         "md5": "be313bb05f016ba67e93d0cc2e05bbb9",
         "first_seen": "2026-11-14",
-        "last_checked": "2026-12-12",
+        "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [

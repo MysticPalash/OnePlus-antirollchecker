@@ -1,13 +1,23 @@
 {
   "history": [
     {
+      "version": "CPH2671_17.0.2.300(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "status": "current",
+      "md5": "84bf48db3f3fd55f07032d67f6298fc8"
+    },
+    {
       "version": "CPH2671_17.0.1.201(EX01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
       "first_seen": "2026-12-13",
       "last_checked": "2026-12-18",
-      "status": "current",
+      "status": "archived",
       "md5": "d9b8c65ebbee57349c2df254924a7fbe"
     },
     {
